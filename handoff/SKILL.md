@@ -21,6 +21,7 @@ Before writing, give every leftover its proper home:
 - Planned work becomes an issue, when the repo tracks work in GitHub issues. So does a decision that waits for the user, as an issue or a comment on one.
 - Where the work stands goes on its issue as a dated comment. If work stops without a merge, keep or drop the claim by the repo's own rules.
 - A fact that outlives the task becomes a memory.
+- What went wrong on a pull request this session merged or stopped working on: if the repo has a `pr-lessons` skill and it has not run in this session for that pull request, run it first. It asks the user about each proposal, so do it before the brief, not after.
 
 If nothing is left after that, write no brief. When this work stream already has one, delete the file, then commit and push the handoffs repo; its git history keeps the text. Say in one line that there is nothing to hand off and where the leftovers went, and stop. A brief whose first next step is "nothing is in flight" should not exist.
 
